@@ -87,6 +87,11 @@
   @media (min-width: 760px) {
     .features { grid-template-columns: 1fr 1fr; }
   }
+  /* На узком экране примеры диалога длиннее строки: чуть мельче, иначе
+     цена «1 200 ₽» рвётся посреди числа. */
+  @media (max-width: 520px) {
+    pre { font-size: 12px; }
+  }
 </style>
 </head>
 <body>
